@@ -1,88 +1,71 @@
-<h1 align="center">Hi, I'm Mohamed 👋</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2EA043&center=true&vCenter=true&width=520&lines=DevOps+%7C+Platform+Engineering;Linux+%C2%B7+Docker+%C2%B7+CI%2FCD;Breaking+things+so+they+run+smoothly" alt="Typing SVG" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:1f6feb,100:2ea043&height=190&section=header&text=Mohamed%20Sayed&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=DevOps%20%7C%20Platform%20Engineering&descSize=20&descAlignY=60" width="100%" alt="Mohamed Sayed, DevOps | Platform Engineering" />
 
 <p align="center">
   <a href="https://linkedin.com/in/mohamed-sayedmaher"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:mohamedsayedmaher.it@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Alexandria,_Egypt-333?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open_to-DevOps_Internships-2ea043?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
 
----
+## 🎮 About me
 
-## 🧭 About me
+> **It all started with a broken headphone driver.** 🎧
 
-My DevOps journey started with a headphone driver. I switched from Windows to Linux, my headphones didn't work, and I fixed it myself. Two years later I'm still on Linux (Fedora, daily).
+I grew up on video games, then fell in love with the internet. When I moved from Windows to Linux, my headphones didn't work. I didn't give up, I found the drivers and fixed it myself. Two years later I'm still on Linux, and I found my path: **DevOps**, because I love it when things run smoothly without going down.
 
-I love it when things run smoothly without going down, so I did my research and found out DevOps was for me. I'm a 2026 IT graduate, and I'm looking for a **DevOps / Platform Engineering internship**.
+```text
+╔══════════════ PLAYER PROFILE ══════════════╗
+  Name        : Mohamed Sayed
+  Class       : DevOps Engineer (in training)
+  Main weapon : Linux (Fedora, daily driver)
+  Skills      : Docker · Git · CI/CD · Python · Go · Bash
+  Side quests : Kubernetes, AWS   [IN PROGRESS]
+  Achievements:
+     🏆 2nd place, DTU CTF 2026
+     🛡️ 120h penetration testing track
+     👑 Led a 10-person team to ship a real product
+  Status      : Looking for a DevOps / Platform Eng internship
+╚════════════════════════════════════════════╝
+```
 
-- 🔭 Building: CI/CD pipelines and containerized deployments
-- 🌱 Learning: **Kubernetes** and **AWS**
-- 🛡️ Also did a 120-hour penetration testing track, so I think about security early
-- 🏆 2nd place, DTU CTF 2026
+## 🚀 Featured project: [KHEMET](https://github.com/AlphaTeam-Khemet)
 
----
+AI-powered smart guide for a major museum. This was my graduation project: I led a team of 10, built the AI services, and **deployed the whole system myself**.
+
+| What I built / ran | Details |
+|---|---|
+| 🏺 Artifact recognition | 70+ classes |
+| 💬 RAG chatbot | History Q&A |
+| 𓂀 Hieroglyph translator | YOLO-based |
+| 🔊 Voice narration | Spoken guide |
+| 🐳 Deployment | 4 FastAPI services on a VPS with **Docker Compose** |
+| 🔧 Team workflow | I managed the team's GitHub |
 
 ## 🛠️ Tech stack
 
-**Daily drivers**
+| | |
+|---|---|
+| **Ops / Infra** | <img src="https://skillicons.dev/icons?i=linux,fedora,bash,docker,githubactions" /> |
+| **Code** | <img src="https://skillicons.dev/icons?i=python,go,git,github" /> |
+| **Data** | <img src="https://skillicons.dev/icons?i=sqlite,postgres" /> |
+| **Learning now** | <img src="https://skillicons.dev/icons?i=kubernetes,aws" /> |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,git,github,githubactions,docker,python,go,sqlite,postgres" />
-</p>
+## 🎓 Training & certificates
 
-**Learning**
+<details>
+<summary><b>Click to expand</b></summary>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=kubernetes,aws" />
-</p>
-
----
-
-## 🚀 Featured project
-
-### [KHEMET](https://github.com/AlphaTeam-Khemet): AI smart guide for the Grand Egyptian Museum
-My graduation project. I led a team of 10 and built the AI side.
-
-- 🏺 Artifact recognition (70+ classes)
-- 💬 RAG chatbot for Egyptian history
-- 𓂀 YOLO-based hieroglyph translator
-- 🔊 Voice narration
-- 🐳 4 FastAPI services, deployed on a VPS with **Docker Compose**
-- 🔧 I managed the team's GitHub workflow too
-
-![](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![](https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black)
-
----
-
-## 🎓 Education & training
-
-- 🎓 B.S. Information Technology, Delta Technological University (2022–2026)
-- 🔐 Digital Egypt Pioneers Initiative (DEPI): Penetration Testing Track, 120H
+- 🎓 B.S. Information Technology, Delta Technological University (2022 to 2026)
+- 🔐 DEPI: Penetration Testing Track, 120H
 - 🐧 Red Hat System Administration I (MaharaTech, ITI)
 - 💻 Boot.dev: Linux, Docker, Git, Go, Python, SQL
 - 🤖 HCIA-AI V3.5 (Huawei ICT Academy)
+- 🛡️ Ethical Hacker, Introduction to Network Security (Cisco)
+- 🏆 2nd Place, DTU CTF 2026
 
----
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MohamedSayed47&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedSayed47&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MohamedSayed47&theme=tokyonight&hide_border=true" />
-</p>
+</details>
 
 ---
 
 <p align="center">
-  <i>Still learning, and I'd love to keep that journey going with your team. 🤝</i>
+  <i>Still learning, and I'd love to keep going with your team. 🤝</i>
 </p>
